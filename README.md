@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Build and track ML Pipelines with DVC
 
 # How to run?
@@ -18,3 +19,4 @@ dvc repro
 dvc dag
 
 dvc metric show
+
